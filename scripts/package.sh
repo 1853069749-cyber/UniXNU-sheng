@@ -317,6 +317,8 @@ PY
   fi
 }
 
+python3 "$DEVICE/scripts/apply-tripleboot-patches.py" "$DEVICE"
+
 run_unixnu "${RELEASE_ARGS[@]}"
 
 # Resolve active work directory and emit explicit boot-<ram>gb.img target(s).
